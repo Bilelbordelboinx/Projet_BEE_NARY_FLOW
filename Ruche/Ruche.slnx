@@ -1,0 +1,27 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM" />
+    <Platform Name="ARM64" />
+  </Configurations>
+  <Project Path="../Opencvtest/Opencvtest.vcxproj" Id="4370102a-0df1-4ae6-9ce5-a5cc2b8f4584">
+    <Deploy />
+  </Project>
+  <Project Path="../Ruche_Mere/Ruche_Mere.vcxproj" Id="012ab770-16b7-4b33-8ec6-ade481444e78">
+    <Deploy />
+  </Project>
+  <Project Path="../testgpio/testgpio.vcxproj" Id="a306f96a-0634-4c0b-9b74-f0ab12fd93c4">
+    <Deploy />
+  </Project>
+  <Project Path="../testGPS/testGPS.vcxproj" Id="a352d56b-74d7-45c1-a128-de2e2d8dd48a">
+    <Deploy />
+  </Project>
+  <Project Path="../Test_GPS_Botn/Test_GPS_Botn.vcxproj" Id="02963b4f-2307-4c20-98b2-04b6f0043284">
+    <Deploy />
+  </Project>
+  <Project Path="../Test_TTN/Test_TTN.vcxproj" Id="f98fb372-ebb0-406c-b0a9-a59dd5f52f50">
+    <Deploy />
+  </Project>
+  <Project Path="Ruche.vcxproj" Id="d99e715b-11b3-42aa-bf61-861f39b3681f">
+    <Deploy />
+  </Project>
+</Solution>
