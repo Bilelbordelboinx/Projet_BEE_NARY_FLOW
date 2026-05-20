@@ -15,6 +15,9 @@
   <Project Path="../testGPS/testGPS.vcxproj" Id="a352d56b-74d7-45c1-a128-de2e2d8dd48a">
     <Deploy />
   </Project>
+  <Project Path="../Test_Botn/Test_Botn.vcxproj" Id="1d1259ac-3c3d-4b83-9ee8-acbb94e3c6dd">
+    <Deploy />
+  </Project>
   <Project Path="../Test_GPS_Botn/Test_GPS_Botn.vcxproj" Id="02963b4f-2307-4c20-98b2-04b6f0043284">
     <Deploy />
   </Project>

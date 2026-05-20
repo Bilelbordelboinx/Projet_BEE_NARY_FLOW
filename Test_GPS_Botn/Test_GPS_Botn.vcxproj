@@ -19,17 +19,17 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\Desktop\GPS 1.0\GPS T3\CCapteur.cpp" />
-    <ClCompile Include="..\..\..\Desktop\GPS 1.0\GPS T3\CCapteurBouton.cpp" />
-    <ClCompile Include="..\..\..\Desktop\GPS 1.0\GPS T3\CCapteurGPS.cpp" />
-    <ClCompile Include="..\..\..\Desktop\GPS 1.0\GPS T3\CGestionnaireGPS.cpp" />
-    <ClCompile Include="..\..\..\Desktop\GPS 1.0\GPS T3\main_GPS.cpp" />
+    <ClCompile Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CCapteur.cpp" />
+    <ClCompile Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CCapteurBouton.cpp" />
+    <ClCompile Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CCapteurGPS.cpp" />
+    <ClCompile Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CGestionnaireGPS.cpp" />
+    <ClCompile Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\main_GPS.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\Desktop\GPS 1.0\GPS T3\CCapteur.h" />
-    <ClInclude Include="..\..\..\Desktop\GPS 1.0\GPS T3\CCapteurBouton.h" />
-    <ClInclude Include="..\..\..\Desktop\GPS 1.0\GPS T3\CCapteurGPS.h" />
-    <ClInclude Include="..\..\..\Desktop\GPS 1.0\GPS T3\CGestionnaireGPS.h" />
+    <ClInclude Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CCapteur.h" />
+    <ClInclude Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CCapteurBouton.h" />
+    <ClInclude Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CCapteurGPS.h" />
+    <ClInclude Include="..\..\..\..\Desktop\GPS 1.0\GPS  BTN\CGestionnaireGPS.h" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <ProjectGuid>{02963b4f-2307-4c20-98b2-04b6f0043284}</ProjectGuid>
